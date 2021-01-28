@@ -33,6 +33,8 @@ Creating a webpage by using some of the HTML tags and CSS. Those are
 
 <h2>Task 3</h2>
 
+Created the cube by using div and span elements
+
 ![](https://github.com/DivyaKuchi-1806/ICPs-2/blob/main/Documentations/Cube_sourcecode.jpg)
 
 <h1>Output</h1>
