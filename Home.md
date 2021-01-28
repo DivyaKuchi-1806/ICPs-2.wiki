@@ -1,0 +1,28 @@
+Welcome to the ICPs-2 wiki!
+
+
+Creating a webpage by using some of the HTML tags and CSS.
+
+<h1>Index.html source code</h1>
+
+![](https://github.com/DivyaKuchi-1806/ICPs-2/blob/main/Documentations/Input.jpg)
+
+<h1>output<h2>
+
+![](https://github.com/DivyaKuchi-1806/ICPs-2/blob/main/Documentations/output.jpg)
+
+<h1>Google task source code</h1>
+
+![](https://github.com/DivyaKuchi-1806/ICPs-2/blob/main/Documentations/Google%20source%20code.jpg)
+
+<h1>Output</h1>
+
+![](https://github.com/DivyaKuchi-1806/ICPs-2/blob/main/Documentations/Googlepage.jpg)
+
+<h1>Creating cube source code</h1>
+
+![](https://github.com/DivyaKuchi-1806/ICPs-2/blob/main/Documentations/Cube_sourcecode.jpg)
+
+<h1>Output</h1>
+
+![](https://github.com/DivyaKuchi-1806/ICPs-2/blob/main/Documentations/Cube.jpg)
