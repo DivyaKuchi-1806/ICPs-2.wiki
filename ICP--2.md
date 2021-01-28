@@ -1,7 +1,13 @@
 Welcome to the ICPs-2 wiki!
 
 
-Creating a webpage by using some of the HTML tags and CSS.
+Creating a webpage by using some of the HTML tags and CSS. Those are
+
+1. Paragraph Tags
+2. Header Tags
+3. Multimedia Tags
+4. Blocked and Inline elements
+5. Div and span elements..etc
 
 <h1>Index.html source code</h1>
 
